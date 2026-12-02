@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MENZ STYLE | Men's Clothing – T-Shirts, Shirts, Jeans, Pants &amp; Hoodies</title>
+  <meta name="description" content="MENZ STYLE – modern men's fashion. Shop T-shirts, shirts, jeans, pants and hoodies with free shipping over ₹999 and cash on delivery.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0b'/%3E%3Ctext x='32' y='44' font-family='Arial Black,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23ff6a00'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="topbar">Winter Collection 2026 is live &nbsp;•&nbsp; Free shipping on orders above ₹999 &nbsp;•&nbsp; Cash on delivery available</div>
+
+  <header class="header" id="header">
+    <div class="container header-row">
+      <button class="icon-btn menu-btn" data-action="toggle-menu" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <a href="#/" class="logo" aria-label="MENZ STYLE home">MENZ<span>STYLE</span></a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/shop" data-nav="shop">Shop All</a>
+        <a href="#/shop?category=tshirts" data-nav="tshirts">T-Shirts</a>
+        <a href="#/shop?category=shirts" data-nav="shirts">Shirts</a>
+        <a href="#/shop?category=jeans" data-nav="jeans">Jeans</a>
+        <a href="#/shop?category=pants" data-nav="pants">Pants</a>
+        <a href="#/shop?category=hoodies" data-nav="hoodies">Hoodies</a>
+      </nav>
+
+      <form class="search" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search jeans, hoodies, black…" aria-label="Search products" autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <div id="accountArea"></div>
+        <a href="#/cart" class="icon-btn cart-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="badge" id="cartCount" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#/" class="logo">MENZ<span>STYLE</span></a>
+        <p class="muted">Modern essentials for the man who dresses with intent. Quality fabrics, honest prices.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/shop?category=tshirts">T-Shirts</a>
+        <a href="#/shop?category=shirts">Shirts</a>
+        <a href="#/shop?category=jeans">Jeans</a>
+        <a href="#/shop?category=pants">Pants</a>
+        <a href="#/shop?category=hoodies">Hoodies</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="#/login">Login</a>
+        <a href="#/register">Create account</a>
+        <a href="#/orders">My orders</a>
+        <a href="#/cart">Cart</a>
+      </div>
+      <div>
+        <h4>Delivery</h4>
+        <p class="muted">Free shipping above ₹999<br>₹79 flat otherwise<br>Cash on delivery across India<br>Easy 7-day returns</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> MENZ STYLE. All rights reserved.</div>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="/js/garments.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

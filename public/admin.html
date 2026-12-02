@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Dashboard | MENZ STYLE</title>
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0b'/%3E%3Ctext x='32' y='44' font-family='Arial Black,sans-serif' font-size='34' font-weight='900' text-anchor='middle' fill='%23ff6a00'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+  <header class="header">
+    <div class="container header-row">
+      <a href="/admin" class="logo">MEN<span>STYLE</span></a>
+      <span class="admin-pill">Admin</span>
+      <div class="header-actions" style="margin-left:auto;gap:10px" id="adminActions" hidden>
+        <span class="admin-user" id="adminUser"></span>
+        <a class="btn btn-sm btn-ghost-light" href="/">View store</a>
+        <button class="btn btn-sm btn-primary" id="logoutBtn" type="button">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="admin" class="container admin-main"></main>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
